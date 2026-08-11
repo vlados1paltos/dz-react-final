@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/dz-react-final/static/css/main.6d8c7662.css",
+    "main.js": "/dz-react-final/static/js/main.f2934e96.js",
+    "index.html": "/dz-react-final/index.html",
+    "main.6d8c7662.css.map": "/dz-react-final/static/css/main.6d8c7662.css.map",
+    "main.f2934e96.js.map": "/dz-react-final/static/js/main.f2934e96.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6d8c7662.css",
+    "static/js/main.f2934e96.js"
+  ]
+}
